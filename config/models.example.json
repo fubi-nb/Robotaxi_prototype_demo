@@ -1,0 +1,42 @@
+{
+  "provider": "kksj",
+  "baseUrl": "https://api.kksj.org",
+  "mode": "kksj",
+  "nodes": {
+    "routineDropoff": {
+      "model": "gpt-5.4",
+      "temperature": 0.25,
+      "maxTokens": 700,
+      "systemPromptRef": "routine-dropoff-agent",
+      "outputSchema": "cabin_agent_response"
+    },
+    "riskDropoff": {
+      "model": "gpt-5.4",
+      "temperature": 0.2,
+      "maxTokens": 700,
+      "systemPromptRef": "risk-dropoff-agent",
+      "outputSchema": "cabin_agent_response"
+    },
+    "kids": {
+      "model": "gpt-5.4",
+      "temperature": 0.55,
+      "maxTokens": 550,
+      "systemPromptRef": "kids-qna",
+      "outputSchema": "cabin_agent_response"
+    },
+    "meeting": {
+      "model": "gpt-5.4",
+      "temperature": 0.2,
+      "maxTokens": 420,
+      "systemPromptRef": "silent-meeting",
+      "outputSchema": "cabin_agent_response"
+    },
+    "trunk": {
+      "model": "gpt-5.4",
+      "temperature": 0.2,
+      "maxTokens": 420,
+      "systemPromptRef": "trunk-reminder",
+      "outputSchema": "cabin_agent_response"
+    }
+  }
+}
